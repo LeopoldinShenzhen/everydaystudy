@@ -98,4 +98,3 @@ Run 完成 → 提取有效 Tool Trace，计算 Hash
 | `action` | 建议新增还是更新已有 Skill |
 | `risk_flags` | 敏感信息、Prompt 注入等风险标记 |
 | `created_at` / `updated_at` | 创建与更新时间 |
-
